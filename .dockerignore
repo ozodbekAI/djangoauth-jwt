@@ -1,0 +1,7 @@
+__pycache__/
+postgres/
+static/
+media/
+venv/
+.git/
+env/
